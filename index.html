@@ -150,6 +150,10 @@ h2{font-weight:800;font-size:34px;line-height:1.1;letter-spacing:-.018em;margin:
 .passos li::before{content:counter(p);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--carmim);color:#fff;font-weight:800;font-size:19px;margin-bottom:14px}
 .passos h3{font-weight:800;font-size:21px;margin:0 0 6px}
 .passos p{margin:0;color:var(--suave)}
+.aviso-rh{margin-top:40px;padding-left:24px;border-left:4px solid var(--carmim);max-width:680px}
+.aviso-rh h3{font-weight:800;font-size:24px;margin:0 0 8px}
+.aviso-rh p{margin:0 0 10px}
+.aviso-rh p:last-child{margin:0;color:var(--suave)}
 
 .intro{color:var(--suave);max-width:60ch;margin:0}
 .linha-tempo{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--tinta)}
@@ -165,7 +169,7 @@ h2{font-weight:800;font-size:34px;line-height:1.1;letter-spacing:-.018em;margin:
 .perguntas details{border-bottom:1px solid var(--fio)}
 .perguntas summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:600;font-size:18px;display:flex;justify-content:space-between;gap:16px}
 .perguntas summary::-webkit-details-marker{display:none}
-.perguntas summary::after{content:"+";color:var(--suave);font-weight:400;font-size:22px;line-height:1;transition:transform .2s ease}
+.perguntas summary::after{flex:none;margin-left:14px;content:"+";color:var(--suave);font-weight:400;font-size:22px;line-height:1;transition:transform .2s ease}
 .perguntas details[open] summary::after{transform:rotate(45deg)}
 .perguntas details p{margin:0 0 16px;color:var(--suave);max-width:60ch}
 
@@ -314,19 +318,24 @@ footer{margin-top:72px;padding-top:22px;padding-bottom:44px;border-top:1px solid
   <ol class="passos">
     <li><h3>Você manda a fatura</h3><p>A deste mês e a do mês anterior, do jeito que vieram da operadora. Se tiver a lista de quem entrou e saiu, mande junto.</p></li>
     <li><h3>A gente confere</h3><p>Comparando os dois meses, achamos cobrança repetida, valor que mudou sem motivo e gente nova sem pedido. Com a lista, achamos também quem saiu e continua sendo cobrado.</p></li>
-    <li><h3>Você recebe tudo pronto</h3><p>Os pontos para revisar, com o valor de cada um, o pedido para a operadora, o que ainda está em aberto e uma mensagem curta para o RH do seu cliente. Quem decide o que enviar é a corretora.</p></li>
+    <li><h3>Você recebe tudo pronto</h3><p>Um relatório com a sua logo, mostrando o que revisar e quanto dá. O pedido para a operadora já vai escrito. Você lê, ajusta se quiser e envia.</p></li>
   </ol>
   <p class="intro" style="margin-top:22px">Na entrada, conferimos também os últimos 6 meses. Depois, todo mês, a conferência acompanha o que ficou em aberto até ser resolvido.</p>
+  <div class="aviso-rh">
+    <h3>Saiu da empresa e ninguém avisou?</h3>
+    <p>Acontece, e olhando só a fatura não dá para perceber. Então a gente também manda uma mensagem para você encaminhar ao RH do cliente, com a lista de quem está no plano. Ele só precisa dizer se alguém já saiu.</p>
+    <p>Fazemos isso no começo e depois de 3 em 3 meses.</p>
+  </div>
 </section>
 
 <section class="largura bloco">
   <h2>Dúvidas comuns</h2>
   <div class="perguntas">
     <details><summary>Preciso instalar alguma coisa?</summary><p>Não. É tudo por e-mail: você manda a fatura e recebe a resposta por escrito.</p></details>
-    <details><summary>E se eu não tiver a lista de quem entrou e saiu?</summary><p>Tudo bem. A conferência compara com a fatura do mês anterior e já acha cobrança repetida, valor que mudou e gente nova. Sem a lista, só não dá para saber quem saiu e continua sendo cobrado.</p></details>
-    <details><summary>Vocês falam com a operadora por mim?</summary><p>Não. A gente mostra os erros e deixa o pedido pronto. Quem envia é a corretora.</p></details>
+    <details><summary>E se eu não tiver a lista de quem entrou e saiu?</summary><p>Dá para fazer sem. Comparamos com a fatura do mês anterior, e quem já saiu a gente descobre perguntando ao RH.</p></details>
+    <details><summary>Vocês falam com a operadora ou com o meu cliente?</summary><p>Não. Deixamos as mensagens escritas e você envia.</p></details>
     <details><summary>Quanto custa?</summary><p>O teste é grátis, com até 3 empresas da sua carteira. Depois, a partir de R$ 200 por mês, conforme o número de empresas clientes. Sem fidelidade: dá para cancelar quando quiser. Os detalhes vão por escrito, por e-mail.</p></details>
-    <details><summary>Que arquivo eu mando?</summary><p>A fatura do jeito que a operadora envia, em PDF ou planilha. A do mês e a do mês anterior.</p></details>
+    <details><summary>Que arquivo eu mando?</summary><p>A fatura que tem o nome das pessoas, em PDF ou planilha, deste mês e do anterior. Só o boleto não serve.</p></details>
     <details><summary>O que acontece com os dados?</summary><p>A fatura tem nome e data de nascimento das pessoas, então tratamos com cuidado. Os arquivos são usados só para a conferência e ninguém mais vê. A leitura do arquivo usa um serviço automático contratado, que não usa os dados para treino e os apaga em até 30 dias. No teste, apagamos tudo em até 30 dias depois da entrega. Antes de mandar, você recebe um termo curto.</p></details>
     <details><summary>Entra a fatura de consultas e exames?</summary><p>Não, só a de mensalidade. Assim, nenhum dado de saúde passa pela conferência.</p></details>
   </div>
